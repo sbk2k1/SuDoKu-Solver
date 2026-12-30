@@ -8,9 +8,31 @@ This application is a Computer Vision Application to detect and solve sudoku puz
 
 To install Sudoku Solver, follow these steps:
 
-1. Clone Repositories.
-2. Install Dependencies. (keras, tensorflow, flask)
-3. Start up app.py
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/sbk2k1/SuDoKu-Solver.git
+   cd SuDoKu-Solver
+   ```
+
+2. Install the dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Start the app from the project folder, so it can find the `Digit Classification.h5` model:
+
+   ```bash
+   python app.py
+   ```
+
+4. Open http://localhost:5000 in your browser.
+
+## Usage
+
+- Upload a clear, straight-on photo of a sudoku puzzle, or take one with your webcam.
+- If no solution is found, try a sharper picture. The model may have misread a digit.
 
 ## Screenshot
 
